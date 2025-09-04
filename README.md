@@ -3,7 +3,7 @@
 A GUI-based tool for analyzing random variables and stochastic processes. The project provides both statistical measures and visualization tools for probability and stochastic process analysis.  
 
 ## Project Info
-- 🗓 **Date**: December 2023
+-  **Date**: December 2023
   
 ## Features  
 - **Random Variables**  
